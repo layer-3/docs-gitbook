@@ -22,8 +22,6 @@
 * [Order Types](trading-on-yellow/order-types.md)
 * [Fees](trading-on-yellow/fees.md)
 * [Account Management](trading-on-yellow/account-management.md)
-* [Fee Split](trading-on-yellow/fee-split.md)
-* [Buyback](trading-on-yellow/buyback.md)
 * [Vip Tiers](trading-on-yellow/vip-tiers.md)
 
 ## For Institutions
@@ -51,18 +49,6 @@
 * [REST API Reference](api-and-sdk/rest-api-reference.md)
 * [WebSocket API Reference](api-and-sdk/websocket-api-reference.md)
 * [Yellow SDK](api-and-sdk/yellow-sdk.md)
-
-## The $YELLOW Token <a href="#the-yellow-token" id="the-yellow-token"></a>
-
-* [Tokenomics](the-yellow-token/tokenomics.md)
-* [Staking & Rewards](the-yellow-token/staking-and-rewards.md)
-* [Token Status & Availability](the-yellow-token/token-status-and-availability.md)
-* [Contracts & Networks](the-yellow-token/contracts-and-networks.md)
-* [Token Integration Event (TIE) & Delivery](the-yellow-token/token-integration-event-tie-and-delivery.md)
-* [Acquiring $YELLOW](the-yellow-token/acquiring-usdyellow.md)
-* [Page 1](the-yellow-token/page-1/README.md)
-  * [referral program](the-yellow-token/page-1/referral-program.md)
-  * [buyback](the-yellow-token/page-1/buyback.md)
 
 ## Community & Resources
 

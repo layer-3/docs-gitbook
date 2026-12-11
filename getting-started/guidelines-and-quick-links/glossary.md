@@ -231,7 +231,7 @@ Exchanges are big players in the network; they usually target a global audience 
 
 #### Fees
 
-Yellow Network will charge fees and reward participants based on their activity. However, fees are not charged for profit; all collected fees are either redistributed to network participants or used to fund the [Reserve Vault](../../yellow-network/yellow-reserve-vault.md).
+Yellow Network will charge fees and reward participants based on their activity. However, fees are not charged for profit; all collected fees are either redistributed to network participants or used to fund the Reserve Vault.
 
 The first layer [(Layer 1)](broken-reference) is a **Liquidity Fee**
 
@@ -321,7 +321,7 @@ When a user's order matches an order from a peer-broker, the platform will use t
 
 #### Reserve Vault
 
-The [Yellow Reserve Vault](../../yellow-network/yellow-reserve-vault.md) is our treasury entity and is tasked with two main responsibilities:
+The Yellow Reserve Vault is our treasury entity and is tasked with two main responsibilities:
 
 1. To provide stability for the [$YELLOW](glossary.md#usdyellow) token
 2. To build a diversified currency reserve to resolve settlement disputes between brokers.

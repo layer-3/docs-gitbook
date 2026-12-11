@@ -4,7 +4,7 @@ description: The funding mechanism for Yellow Reserve Vault
 
 # Clearing Fee
 
-Fees are paid from the broker to the [Yellow Network Reserve Vault](../yellow-reserve-vault.md).
+Fees are paid from the broker to the Yellow Network Reserve Vault.
 
 A Clearing Fee is due whenever broker positions are cleared or settled on Yellow Network. The fee is calculated as % of the settlement liability, converted into $YELLOW, and invoiced to each broker's dedicated $YELLOW spending wallet on settlement.
 

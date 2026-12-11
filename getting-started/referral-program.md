@@ -11,7 +11,7 @@ Refer users to Yellow. Earn a share of their trading fees.
 * Partners earn **20–50%** of the trading fees paid by users they refer.
 * Paid in **USDT**, no matter what currency the original fee was collected in.
 * For **12 months** from each referred user's first trade.
-* Paid from the **referral bucket** of the [Fee Split](../trading-on-yellow/fee-split.md). You are not paid on top of the user's fee — you are paid from it.
+* Paid from the **referral bucket** of the fee split. You are not paid on top of the user's fee — you are paid from it.
 
 ## Terms
 
@@ -39,6 +39,4 @@ If you signed up through someone's link, the benefit is already attached to your
 
 ## Related
 
-* [Fee Split](../trading-on-yellow/fee-split.md) — where referral commissions are paid from
 * [VIP Tiers](../trading-on-yellow/vip-tiers.md) — the tier benefit partners can grant
-* [$YELLOW Buyback](../trading-on-yellow/buyback.md) — the bucket your fees go to without a referral

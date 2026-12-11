@@ -39,7 +39,7 @@ $YELLOW token margin accounts ensure accountability and prevent overexposure, th
 
 Yellow Network is a non-profit organization where market makers earn 100% of the liquidity provisioning fees. Our P2P technology allows brokers to define the [fees ](../yellow-network/fees/)at their discretion, creating unprecedented fee transparency.&#x20;
 
-Yellow Network only charges a small settlement fee to users to fund the [Yellow Reserve Vault](../yellow-network/yellow-reserve-vault.md) which serves to resolve settlement disputes and acts as a treasury for the Yellow Network ecosystem. With this approach, every participant contributes to safety and security.
+Yellow Network only charges a small settlement fee to users to fund the Yellow Reserve Vault which serves to resolve settlement disputes and acts as a treasury for the Yellow Network ecosystem. With this approach, every participant contributes to safety and security.
 
 ## Key Stakeholders
 

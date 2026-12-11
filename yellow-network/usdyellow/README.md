@@ -46,7 +46,7 @@ Learn more about the [Clearing Fee](../fees/clearing-fee.md)
 
 The Yellow Reserve Vault or (Yellow Community Vault) is our concept of a treasury to secure Yellow Network. As the network is growing so will the Reserve Vault, providing security and comfort to all participants.&#x20;
 
-Learn more about the [Reserve Vault](../yellow-reserve-vault.md)
+Learn more about the Reserve Vault
 
 ## Token Distribution
 
