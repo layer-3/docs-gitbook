@@ -1,3 +1,5 @@
+> **Legacy documentation (2024–2025), no longer maintained and superseded. It does not describe the YELLOW token; see the YELLOW crypto-asset white paper published under MiCA.**
+
 # Welcome to Yellow!
 
 Markets should be open, fast, and fair.
