@@ -321,10 +321,7 @@ When a user's order matches an order from a peer-broker, the platform will use t
 
 #### Reserve Vault
 
-The Yellow Reserve Vault is our treasury entity and is tasked with two main responsibilities:
-
-1. To provide stability for the [$YELLOW](glossary.md#usdyellow) token
-2. To build a diversified currency reserve to resolve settlement disputes between brokers.
+The Yellow Reserve Vault is our treasury entity. It is tasked with building a diversified currency reserve to resolve settlement disputes between brokers.
 
 #### Retail Brokers
 
